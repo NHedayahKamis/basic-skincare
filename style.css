@@ -1,0 +1,36 @@
+h1 {
+    font-size: 60px;
+    color: palevioletred;
+    text-align: center;
+}
+
+header img {
+    width: 100px;
+    height: auto;
+}
+
+main img {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 50%;
+}
+h2 {
+    font-size: 40px;
+    color: pink;
+    text-align: left;
+}
+h3 {
+    font-size: 20px;
+    text-align: left;
+    color: blueviolet;
+}
+h4 {
+    font-size: 20px;
+    text-align: left;
+    color: blueviolet;
+}
+p {
+    text-align: center;
+}
+
